@@ -1,4 +1,6 @@
-# 6 Reinigung und Pflege
+# 6 Reinigung und Pflege des LAP-TEQ PLUS Atmosphere
+
+Die Geräteübersicht in Kapitel 3 zeigt das Druckausgleichsventil des Sensors für Temperatur, Luftfeuchtigkeit und Luftdruck (Position 3).
 
 !!! danger "Gefahr!"
     **Lebensgefahr durch elektrischen Schlag!**
@@ -16,6 +18,5 @@
     Die Oberfläche kann beschädigt werden.
     Zur Reinigung dürfen keine kratzenden oder scheuernden Gegenstände oder aggressiven Reinigungsmittel verwendet werden.
 
-* Verwenden Sie für die Reinigung des Gehäuses einen weichen, fusselfreien mit milder Seifenlauge angefeuchteten Putzlappen.
-* Vermeiden Sie Scheuerbewegungen auf der Displayscheibe und auf der Glasscheibe, welche die Laseraustrittsöffnung verschließt
+* Reinigen Sie das Sensorgehäuse mit einem weichen, fusselfreien Tuch, das mit milder Seifenlauge angefeuchtet ist.
 * Keine Chemikalien, Reinigungs- oder Lösemittel benutzen. Dies kann zu einer Verfärbung und Korrosion der Außenseite des Geräts führen oder einen elektrischen Schlag oder Brand zur Folge haben.

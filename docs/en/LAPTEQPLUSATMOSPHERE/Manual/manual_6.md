@@ -1,4 +1,6 @@
-# 6 Cleaning
+# 6 Cleaning the LAP-TEQ PLUS Atmosphere
+
+The device overview in chapter 3 shows the pressure compensation valve for the temperature, humidity and pressure sensor (item 3).
 
 !!! danger "Danger!"
     **Danger to life from electric shock!**
@@ -16,6 +18,5 @@
     The surface can be damaged.
     Do not use scratching or abrasive objects or aggressive cleaning agents for cleaning.
 
-* Use a soft, lint-free cleaning cloth dampened with mild soapy water to clean the housing.
-* Avoid scrubbing motions on the display window and on the glass window covering the laser outlet.
+* Use a soft, lint-free cloth dampened with mild soapy water to clean the sensor housing.
 * Do not use chemicals, cleaning agents or solvents. This can lead to discolouration and corrosion of the outside of the device or result in an electric shock or fire.
